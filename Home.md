@@ -16,4 +16,3 @@ I only created this plugin just to make navigating my college course summaries a
 
 If you would like to contribute to Markdown Headers, any help is always welcome!
 Whether you want to report a bug, suggest a new feature, or submit a patch, please head over to our [contributing guidelines](https://github.com/AntonVanAssche/md-headers.nvim/blob/master/CONTRIBUTING.md) to get started..
-
